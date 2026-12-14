@@ -73,19 +73,18 @@ Scenario and sensitivity analysis demonstrate how changes in acquisition efficie
 
 ## Repository Contents
 
-- **GlowCart_Financial_Forecast.xlsx** — Integrated financial model and dashboard
-- **GlowCart_Monte_Carlo_Simulation.ipynb** — Python-based risk simulation
-- **GlowCart_Monte_Carlo_Results.csv** — Simulation output dataset
-- **Executive_Dashboard.png** — Dashboard preview
+| File | What it contains |
+| --- | --- |
+| [Executive dashboard preview](./Executive_Dashboard.png) | A quick look at the forecast, cash trends, and risk drivers. |
+| [Executive dashboard workbook](./GlowCart_Executive_Dashboard.xlsx) | The editable Excel dashboard. |
+| [3-year financial forecast workbook](./GlowCart_3_Year_Financial_Forecast.xlsx) | The 36-month forecast, assumptions, income statement, balance sheet, and cash flow statement. |
+| [Monte Carlo simulation notebook](./GlowCart_Monte_Carlo_Simulation%20%284%29.ipynb) | The Python notebook used to simulate 1,000 outcomes. |
+| [Simulation results](./GlowCart_Monte_Carlo_Results.csv) | The saved outputs from the simulation. |
 
 ## How to Use
 
-1. Download the Excel workbook.
-2. Review or modify the business assumptions.
-3. Explore the updated financial statements and dashboard.
-4. Open the Python notebook in Google Colab.
-5. Update the workbook path if necessary and run the simulation.
-6. Refresh the scenario, sensitivity and risk analysis snapshots when assumptions change.
+- **Explore the project:** Open the dashboard preview first. Use the forecast workbook to see the assumptions behind the numbers.
+- **Run the simulation:** Download `GlowCart_3_Year_Financial_Forecast.xlsx`, open the notebook in Google Colab, and run the cells in order. When prompted, upload only the forecast workbook, not the dashboard workbook. If you change the assumptions, recalculate and save the forecast in Excel before uploading it.
 
 ## Disclaimer
 
